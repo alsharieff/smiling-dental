@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  @keyframes floatSlow {
+    0%,
+    100% {
+      transform: translateY(0px);
+    }
+    50% {
+      transform: translateY(-6px);
+    }
+  }
+  .animate-float {
+    animation: floatSlow 4s ease-in-out infinite;
+  }
+  .animate-float-delayed {
+    animation: floatSlow 4s ease-in-out infinite 0.8s;
+  }
+}
