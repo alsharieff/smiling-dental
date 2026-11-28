@@ -20,36 +20,49 @@ export const CLINIC_INFO = {
   whatsapp: "https://wa.me/63281234567",
 };
 
+import GeneralDentistryImg from "../assets/general-dentistry.webp";
+import TeethWhiteningImg from "../assets/teeth-whitening.webp";
+import DentalImplantsImg from "../assets/dental-implants.webp";
+import OrthodonticsImg from "../assets/orthodontics.webp";
+import VeneersCrownsImg from "../assets/veneers-crowns.webp";
+import EmergencyDentalImg from "../assets/emergency-dental.webp";
+
 export const SERVICES = [
   {
     title: "General Dentistry",
     desc: "Routine check-ups, professional cleanings, fillings, and preventive care to keep your smile healthy year-round.",
     accent: "bg-dental-50 text-dental-500",
+    img: GeneralDentistryImg,
   },
   {
     title: "Teeth Whitening",
     desc: "Professional in-office and take-home whitening systems for a noticeably brighter smile in as little as one visit.",
     accent: "bg-amber-50 text-amber-600",
+    img: TeethWhiteningImg,
   },
   {
     title: "Dental Implants",
     desc: "Permanent, natural-looking tooth replacements that restore your ability to eat, speak, and smile with confidence.",
     accent: "bg-purple-50 text-purple-600",
+    img: DentalImplantsImg,
   },
   {
     title: "Orthodontics",
     desc: "Traditional braces and clear aligner therapy to straighten teeth and correct bite issues for all ages.",
     accent: "bg-pink-50 text-pink-600",
+    img: OrthodonticsImg,
   },
   {
     title: "Veneers & Crowns",
     desc: "Custom-crafted porcelain veneers and crowns to reshape, protect, and beautify damaged or discolored teeth.",
     accent: "bg-blue-50 text-blue-600",
+    img: VeneersCrownsImg,
   },
   {
     title: "Emergency Dental",
     desc: "Same-day emergency appointments for toothaches, broken teeth, lost crowns, and other urgent dental needs.",
     accent: "bg-emerald-50 text-emerald-600",
+    img: EmergencyDentalImg,
   },
 ];
 
