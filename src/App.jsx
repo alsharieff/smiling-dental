@@ -1,9 +1,6 @@
-import React, { useState } from "react";
+﻿import React, { useState } from "react";
 import { Helmet } from "react-helmet-async";
-import {
-  CLINIC_INFO,
-  SCHEMA_GRAPH,
-} from "./data/clinicData";
+import { CLINIC_INFO, SCHEMA_GRAPH } from "./data/clinicData";
 
 const TODAY_STR = new Date().toISOString().split("T")[0];
 
@@ -80,7 +77,9 @@ export default function App() {
       if (data.success) {
         setSubmitted(true);
       } else {
-        setErrorMsg(data.message || "Failed to send booking. Please try again.");
+        setErrorMsg(
+          data.message || "Failed to send booking. Please try again.",
+        );
       }
     } catch {
       setErrorMsg("Network error. Please check your connection and try again.");
